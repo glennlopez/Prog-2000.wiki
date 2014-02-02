@@ -1,1 +1,0 @@
-Welcome to the lab2_1 wiki!
