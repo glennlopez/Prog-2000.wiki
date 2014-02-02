@@ -1,5 +1,5 @@
 > /*-- function --*/ 
-> code(){}
+code(){}
 > /*-- end function --*/
 The type of commenting style above is useful for commenting out entire functions in 2 keystrokes for debugging. For example deleting */ at the end of /*-- function --*/ will comment out the entire function.
 
