@@ -15,6 +15,7 @@ behavior?
 5. What bitwise logical operations are performed in this program?
 
 6. Explain the function of bit masking, as used in this program.
+> Bit masking (push_b=push_b&0x01) is used in this script to be able to use both buttons to control the same function.
 
 7. Does this program stop by itself? Why?
 > As long as the conditions for the loop is true then it will be stuck in this routine till the condition is false. For the program to stop by it self we need to have an else statement.
