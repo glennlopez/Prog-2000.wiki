@@ -13,6 +13,7 @@ button pushed, then, repeat without pushing the test push button. Can you explai
 behavior?
 
 5. What bitwise logical operations are performed in this program?
+> Both AND & XOR | AND is used for push_b&0x01 XOR is used otherwise you will have a debounce effect of the led.
 
 6. Explain the function of bit masking, as used in this program.
 > Bit masking (push_b=push_b&0x01) is used in this script to be able to use both buttons to control the same function.
