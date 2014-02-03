@@ -17,8 +17,10 @@ behavior?
 6. Explain the function of bit masking, as used in this program.
 
 7. Does this program stop by itself? Why?
+> As long as the conditions for the loop is true then it will be stuck in this routine till the condition is false. For the program to stop by it self we need to have an else statement.
 
 8. How does “=” differ from “==”?
 > "=" means "is" (aka: assigning operator) and "==" means "is equal to" (aka: conditional operator). Example: A=B; B==0x00;
 
 9. What is a “compound statement”?
+> Statements enclosed inside curly braces.
