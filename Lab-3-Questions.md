@@ -19,5 +19,6 @@ behavior?
 7. Does this program stop by itself? Why?
 
 8. How does “=” differ from “==”?
+> "=" means "is" (assigns) and "==" means "is equal to" (conditional).
 
 9. What is a “compound statement”?
