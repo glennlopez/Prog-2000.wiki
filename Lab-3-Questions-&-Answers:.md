@@ -11,8 +11,13 @@ observe?
 hold in the “test” Push Button while you single step. Continue to single step with the test
 button pushed, then, repeat without pushing the test push button. Can you explain this
 behavior?
+
 5. What bitwise logical operations are performed in this program?
+
 6. Explain the function of bit masking, as used in this program.
+
 7. Does this program stop by itself? Why?
+
 8. How does “=” differ from “==”?
+
 9. What is a “compound statement”?
