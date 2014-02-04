@@ -11,9 +11,10 @@ observe?
 hold in the “test” Push Button while you single step. Continue to single step with the test
 button pushed, then, repeat without pushing the test push button. Can you explain this
 behavior?
+If statement works as expected, 
 
 5. What bitwise logical operations are performed in this program?
-> Both AND & XOR | AND is used for push_b&0x01 XOR is used otherwise you will have a debounce effect of the led.
+> Both AND & XOR | AND is used for push_b&0x01 XOR is used otherwise you will have a switch bouncing effect of the led.
 
 6. Explain the function of bit masking, as used in this program.
 > Bit masking (push_b=push_b&0x01) is used in this script to be able to use both buttons to control the same function.
@@ -22,7 +23,7 @@ behavior?
 > As long as the conditions for the loop is true then it will be stuck in this routine till the condition is false. For the program to stop by it self we need to have an else statement.
 
 8. How does “=” differ from “==”?
-> "=" means "is" (aka: assigning operator) and "==" means "is equal to" (aka: conditional operator). Example: A=B; B==0x00;
+> "=" means "is" (aka: assigning operator) and "==" means "is equal to" (aka: conditional operator). Example: "push_button == 0x00" means push_button IS EQUAL TO to 0x00 while "push_button = PCIN" means push_button IS PCIN
 
 9. What is a “compound statement”?
 > Statements enclosed inside curly braces.
