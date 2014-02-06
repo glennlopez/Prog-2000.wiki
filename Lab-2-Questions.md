@@ -4,6 +4,7 @@
  
 2. Provide one reason why you would include the “ez8.h” header file in your programs if you 
 will access PORTS in your programs? 
+
 > If we dont #include <ez8.h>, the code wouldn't compile because the compiler wouldn't know what to make of PAIN, PAOUT, etc.. hell, you wouldn't be able to do anything so thats every reason in one sentence.
 
  
