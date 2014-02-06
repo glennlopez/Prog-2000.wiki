@@ -10,9 +10,10 @@ will access PORTS in your programs?
  
 3. What is “main()” in a C program? 
 
-> "main()" contains instructions that tell the uC to carry out whatever instructions you want. But it's not officially required to do anything. All C language programs require a main() function; it doesn't really have to do anything other than be present inside your C source code.
+> "main()" contains instructions that tell the uC to carry out whatever instructions you want (it's not required to do anything). All C language programs require a main() function; it doesn't really have to do anything other than be present inside your C source code.
  
 4. Describe one difference between a “char” and an “int” variable?  
+> Char = CHARacter (numbers and letters) | int = INTiger (numbers only). As you can see, they are both integral types. A Char typically holds less values, the range of Char is from 0-255 while that of int is from -2147483647-1 to 2147483647
  
 5. What is the effect of this statement in your C program: #define PI 3.14159 ?  
  
