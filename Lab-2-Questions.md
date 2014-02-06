@@ -9,6 +9,8 @@ will access PORTS in your programs?
 
  
 3. What is “main()” in a C program? 
+
+> "main()" contains instructions that tell the uC to carry out whatever instructions you want. But it's not officially required to do anything. All C language programs require a main() function; it doesn't really have to do anything other than be present inside your C source code.
  
 4. Describe one difference between a “char” and an “int” variable?  
  
