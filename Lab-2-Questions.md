@@ -3,7 +3,9 @@
 > The preprocessor examines the code before actual compilation of code begins (akin to dependencies with respect to Bash scripting) and resolves all these directives before any code is actually compiled. These include files can be anything from identifiers to subroutines that are commonly used within the project. To save code-space (code golfing) we create a library or header files (.h) and '#include' them in the preprocessor directive.
  
 2. Provide one reason why you would include the “ez8.h” header file in your programs if you 
-will access PORTS in your programs?  
+will access PORTS in your programs? 
+> If we dont #include <ez8.h>, the code wouldn't compile because the compiler wouldn't know what to make of PAIN, PAOUT, etc.. hell, you wouldn't be able to do anything so thats every reason in one sentence.
+
  
 3. What is “main()” in a C program? 
  
