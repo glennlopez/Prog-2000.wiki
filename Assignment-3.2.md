@@ -2,10 +2,10 @@
 configured for push-pull operation.
 
 > </ul>
-> <li>PEADDR = 0x01;</li>
-> <li>PECTL = 0x80;</li>
-> <li>PEADDR = 0x03;</li>
-> <li>PECTL = 0x00;</li>
+> <li>PCADDR = 0x01;</li>
+> <li>PCCTL = 0x80;</li>
+> <li>PCADDR = 0x03;</li>
+> <li>PCCTL = 0x00;</li>
 > </ul>
 
 2) Write the C statement that will turn ON all three LEDs in the circuit below, while sending logic 0 to PORT
@@ -20,6 +20,6 @@ lines that are not connected to an LED.
 
 > <ul>
 > <li>unsigned char "switch1";
-> <li>switch1 = PEIN;
+> <li>switch1 = PCIN;
 > <li>switch1 = switch1 & 0x80;    //<-- 0x80 is-inbinary 10xx 00xx
 > </ul> 
