@@ -13,8 +13,10 @@ lines that are not connected to an LED.
 > 00001100b = 0ch ----> PAOUT = 0x0Ch;
 
 Write the C statements that will:
- • assign the logic level of the switch to a char variable named “switch!”
- • mask off all PORT lines that are not connected to the switch
+<ul>
+ <li>assign the logic level of the switch to a char variable named “switch!”
+ <li>mask off all PORT lines that are not connected to the switch
+</ul>
 
 > <ul>
 > <li>unsigned char "switch1";
