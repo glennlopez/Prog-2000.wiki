@@ -39,7 +39,7 @@
 
 4) What is a “WATCH” Window and why would you use it?
 <br />
-Assuming you're the kind of software eng. that doesnt make use of psuedocode, flowcharts and get payed by the hour... I suppose you can use it as an excuse for debugging errors out of your software. However, if you're on a salary payrol, know how to create mind-maps to organize your algorithm and would like to get work done asap for an early vacation you should probably consider using http://www.sublimetext.com/ 
+> Assuming you're the kind of software eng. that doesnt make use of psuedocode, flowcharts and get payed by the hour... I suppose you can use it as an excuse for debugging errors out of your software. However, if you're on a salary payrol, know how to create mind-maps to organize your algorithm and would like to get work done asap for an early vacation you should probably consider using http://www.sublimetext.com/ 
 
 5) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts.
