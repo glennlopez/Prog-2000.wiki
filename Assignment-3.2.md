@@ -10,7 +10,7 @@ configured for push-pull operation.
 
 2) Write the C statement that will turn ON all three LEDs in the circuit below, while sending logic 0 to PORT
 lines that are not connected to an LED.
-> 00001100b = 0ch ----> PAOUT = 0x0Ch;
+> 00001100b = 0C ----> PAOUT = 0x0C;
 
 3) Write the C statements that will:
 <ul>
