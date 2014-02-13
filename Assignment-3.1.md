@@ -39,29 +39,19 @@
 
 4) What is a “WATCH” Window and why would you use it?
 <br />
-> Assuming you're the kind of software eng. that doesnt make use of psuedocode, flowcharts and get payed by the hour... I suppose you can use it as an excuse for debugging errors out of your software. However, if you're on a salary payrol, know how to create mind-maps to organize your algorithm and would like to get work done asap for an early vacation you should probably consider using http://www.sublimetext.com/ 
+> If you get payed by the hour... I suppose you can use it as an excuse for debugging errors out of your software. However, if you're on a salary payrol, and would like to get a lot done asap for an early vacation you should probably consider using SublimeText vs Zilogs IDE
 
-5) Write a simple C program using a while loop that will count up from 0 to 10. Single step
+5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts.
 <br />
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-
-
-
-
-6) Write a simple C program using a while loop that will count down from 10 to 0. Single step
-through the program and look at your count variable in the WATCH window, as it counts.
-<br />
-<br />
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-<br /> 
-
+unsigned char glenn = 0<br /> 
+while (glenn !=10) <br /> 
+{<br /> 
+glenn ++;<br /> 
+}<br /> 
+else<br />
+{<br />
+glenn --;<br />
+}<br />
 
 
