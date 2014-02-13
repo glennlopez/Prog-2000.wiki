@@ -44,7 +44,7 @@
 5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts.
 <br />
-> unsigned char glenn = 0<br /> 
+> unsigned char glenn = 0;<br /> 
 > while (glenn !=10) <br /> 
 > {<br /> 
 > glenn ++;<br /> 
