@@ -49,9 +49,10 @@ through the program and look at your count variable in the WATCH window, as it c
 > {<br /> 
 > glenn ++;<br /> 
 > }<br /> 
-> else<br />
-> {<br />
-> glenn --;<br />
-> }<br />
-
+<br />
+> unsigned char glenn = 10;<br /> 
+> while (glenn !=0) <br /> 
+> {<br /> 
+> glenn --;<br /> 
+> }
 
