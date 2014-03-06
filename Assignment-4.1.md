@@ -1,1 +1,1 @@
-<image>
+![assignment image](http://i.imgur.com/phGMVO9.jpg)
