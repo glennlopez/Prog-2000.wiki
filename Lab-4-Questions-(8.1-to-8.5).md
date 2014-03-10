@@ -9,11 +9,11 @@ each from the program in this lab.
 
 
 8.3 What is wrong with this assignment?: p_mystr = mystr[2]; 
-> There is nothing wrong with p_mystr = mystr - it is safe to assign from a char-array to a char-pointer, and the meaning is **to make the pointer point to the first item in the array**.
+> **In the real world:** There is nothing wrong with p_mystr = mystr - it is safe to assign from a char-array to a char-pointer as long as you don't have a condition where you are making "address container"="data". p_mystr = mystr[2] basically means **to make the pointer point to the first item in the array**" (this question makes no sense and needs to be worded properly)
 
 
 8.4 Why is this assignment correct?: *p_mystr= mystr[2]; 
-> *p_mystr=mystr[2] means something else - * operator means "the value pointed to", so what this means is "in the memory address where p_mystr is pointing, copy the character mystr[2]"
+> *p_mystr=mystr[2] means something else - * operator means "the value pointed to", so what this means is "in the memory address where p_mystr is pointing, copy the character mystr[2]". This will work becuase you are setting a pointer variable on a pointer constant.
 
 
 8.5 Define the following terms: source code, debug, pointer, array element, string constant.
