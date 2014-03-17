@@ -32,7 +32,8 @@ The first program, 5.1 (lab5_1.c) is used to test your hardware and wiring.
 Study how it works and try it out. Troubleshoot any hardware connection errors. Next,
 study the requirements for program assignment 5.3. Then, draw a flowchart that
 describes how programming assignment 5.3 is supposed to work.
-
+> in progress...
 
 Write program 5.3 (lab5_3.c) based on your flowchart. Put this lab, along with your
 flowchart, in your Lab Manual. Demonstrate your running program to your instructor.
+> in progress...
