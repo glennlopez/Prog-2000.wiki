@@ -1,12 +1,7 @@
 1. Re-read chapters 10 and 11 of “C by Example” on loops. Don’t forget to make notes on
 what you have read.
 
-Visit http://www.learn-c.org/ for structured lessons on C programming
-
-
-
 2. Read the handout: “Structured Programming and Flowcharts”.
-
 
 3. Describe on paper, the difference between: an “if” statement, a “while” loop, a
 “do..while” loop, and a “for” loop. Put this assignment in your Lab Manual (your duotang
@@ -17,6 +12,19 @@ folder) along with the rest of Lab 5. This will be part of your mark.
 > `if (test expression) {
 >        statement/s to be executed if test expression is true;
 > }`
+
+> **While loop:**<br>
+> The while loop checks whether the  test expression is true or not. Stops executing when expression is false.
+> `while (test expression) {
+>      statement/s to be executed.  
+> }`
+
+> **Do..While:**<br>
+> Code is executed at first then the condition is checked. So, the code are executed at least once in do...while loops.
+> `do {
+>    some code/s;
+> }
+> while (test expression);`
 
 4. Do Lab 5. The first program, 5.1 (lab5_1.c) is used to test your hardware and wiring.
 Study how it works and try it out. Troubleshoot any hardware connection errors. Next,
