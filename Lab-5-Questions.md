@@ -26,6 +26,12 @@ folder) along with the rest of Lab 5. This will be part of your mark.
 > }
 > while (test expression);`
 
+> **For loop:**<br>
+> The initialization statement is executed only once at the beginning of the for loop. Then the test expression is checked by the program. If the test expression is false, for loop is terminated.
+> `for(initialization statement; test expression; update statement) {
+>        code/s to be executed; 
+> }`
+
 4. Do Lab 5. The first program, 5.1 (lab5_1.c) is used to test your hardware and wiring.
 Study how it works and try it out. Troubleshoot any hardware connection errors. Next,
 study the requirements for program assignment 5.3. Then, draw a flowchart that
