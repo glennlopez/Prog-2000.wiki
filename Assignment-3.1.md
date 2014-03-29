@@ -56,3 +56,5 @@ through the program and look at your count variable in the WATCH window, as it c
 > glenn --;<br /> 
 > }
 
+Bitwise operators can be tricky, if this doesnt help heres a video explaining what why are...
+http://youtu.be/HB0TFkQATBo
