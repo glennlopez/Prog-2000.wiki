@@ -1,1 +1,1 @@
-[Video on flowcharting](https://www.youtube.com/watch?v=DF2XAc07eI0)
+[Video on how to flowchart](https://www.youtube.com/watch?v=DF2XAc07eI0)
