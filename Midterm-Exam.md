@@ -7,3 +7,9 @@ Sharing is caring so I expect you to give a copy to everyone in your class. Reme
 - Okanagan College
 
 These colleges have the same ethos and values as I do when it comes to education. Best of all, its Hojat free! 
+
+If you have problems during exams (nervousness, etc..) I highly recommend you read up on "Nootropics".
+
+**I recommend:**
+- Modafinil or Adrafinil during your study mesh
+- L-Theanine & Phenylpiracetam while you take the exam to keep you calm and concentrated 
