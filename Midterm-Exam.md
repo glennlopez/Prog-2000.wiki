@@ -12,4 +12,4 @@ If you have problems during exams (nervousness, etc..) I highly recommend you re
 
 **I recommend:**
 - Modafinil or Adrafinil during your study mesh
-- L-Theanine & Phenylpiracetam & L-Tyrosine while you take the exam to keep you calm and concentrated 
+- L-Theanine & Phenylpiracetam & L-Tyrosine while you take the exam to keep you calm, concentrated, and at 100% 
