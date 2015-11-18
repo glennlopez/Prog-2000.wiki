@@ -39,7 +39,7 @@
 
 4) What is a “WATCH” Window and why would you use it?
 <br />
-> Watch Window lets you know what is going on step-by-step (rather, memory execution by memory execution) or line by line of what your code/firmware is doing. [Fact: Since your code is held in non-volatile memory devices such as ROM, EPROM, or flash memory it is FIRMWARE]
+> Watch Window lets you know what is going on step-by-step (rather, memory execution by memory execution) or line by line of what your code/firmware is doing. [Fact: Since your code is held in non-volatile memory devices such as ROM, EPROM, or flash memory it is officially called a FIRMWARE. Software is what you get when you have a Kernel to Hardware translation happening.]
 
 5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts.
