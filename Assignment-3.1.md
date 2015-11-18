@@ -39,7 +39,7 @@
 
 4) What is a “WATCH” Window and why would you use it?
 <br />
-> If you get payed by the hour... I suppose you can use it as an excuse for debugging errors out of your software. However, if you're on a salary payrol, and would like to get a lot done asap for an early vacation you should probably consider using SublimeText vs Zilogs IDE
+> Watch Window lets you know what is going on step-by-step (rather, memory execution by memory execution) or line by line of what your code/firmware is doing. [Fact: Since your code is held in non-volatile memory devices such as ROM, EPROM, or flash memory it is FIRMWARE]
 
 5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts.
