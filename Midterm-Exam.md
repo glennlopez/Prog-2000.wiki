@@ -1,5 +1,7 @@
 I cannot post the actual Midterm on github (this website). I do not want a DMCA take-down notice. You can email me and ask for the midterm exam copy. I will provide you with a link and you can give it to whom ever you like as soon as I get around to it.
 
+> NOTE: I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches -- first year EET is one giant money making scam, its true... other colleges only take 2 years to complete the same diploma) This results in a differently generated exam every term.
+
 You can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. I do provide it for free but may take me a while to respond to emails. If you are desperate the link above is for you (other students may have a copy as well so be resourceful and ask around). I only have it available for purchase using bitcoin because I know for a fact that all of RRC's instructors are too antiquated to understand bitcoin. This also allows me to decentralize the file making a DMCA take-down notice ridiculously useless.
 
 Sharing is caring so I expect you to give a copy to everyone in your class. Only imbeciles consider school as a place of competition. If you are this imbecile trying to gain an unfair advantage by keeping resource to yourself, then I hope you die.
