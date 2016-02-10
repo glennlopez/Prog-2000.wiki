@@ -4,4 +4,4 @@ I am providing these answers to help fellow students out. Many instructors will 
 
 Unfortunately in life, things happen. Unexpected teen pregnancy, family emergency, relationship breakups that have you depressed for weeks etc... You need a safety-net when life happens. Thats what this is -- your safety-net. But hey, if you want to utilize your safetynet to be lazy you can do that too, I aint stoppin you bro. But trust me when I say you're going to wish you hadn't when shit gets real.
 
-For those going into Electrical that could care less about programming... I'll just say this: Your attitude towards engineering saddens me. You should be asking yourself why you got into engineering in the first place. Probably money right? Just sell drugs, its tax free.
+For those going into Electrical that could care less about programming... I'll just say this: Your attitude towards engineering saddens me. You should be asking yourself why you got into engineering in the first place. Probably money right? Just sell drugs, its tax free. For the "engineer" title perhaps? Just download your diploma on kickasstorrent (its just as useless as you will be with that attitude).
