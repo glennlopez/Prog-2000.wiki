@@ -2,6 +2,6 @@ I cannot post the actual Midterm on github (this website). I do not want a DMCA 
 
 I've decentralized the payment processor to bitcoin for downloading the midterm, which means you can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (other students may have a copy as well so be resourceful and ask around). 
 
-Sharing is caring so I expect you to give a copy to everyone in your class. Only imbeciles consider school as a place of competition. If you are this imbecile trying to gain an unfair advantage by keeping resource to yourself, then I hope you die.
+Sharing is caring so I expect you to give a copy to everyone in your class. Only imbeciles consider school as a place of competition.
 
 > **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term.
