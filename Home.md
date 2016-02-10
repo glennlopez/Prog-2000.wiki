@@ -1,4 +1,4 @@
->**Note:** If the questions in the handout change, or a new hand out is given which is not included in this repo, dont be afraid to send me a photo of the handout glennlopez@gmail.com / (251) 239-6403 so I can answer them for everyone when I have the time. 
+>**Note:** If the questions in the handout change, or a new hand out is given which is not included in this repo, dont be afraid to send me a photo of the handout glennlopez@gmail.com so I can answer them for everyone when I have the time. 
 
 I am providing these answers to help fellow students out. Many instructors will argue that what I'm doing is wrong. I disagree. The fact is, if you wanna cheat go ahead, because by the 3rd year (if you ever make it that far)... you're going to wish you hadn't cheated at all in the first place lol. 
 
