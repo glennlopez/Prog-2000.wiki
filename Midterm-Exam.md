@@ -4,4 +4,4 @@ I've decentralized the payment processor to bitcoin for downloading the midterm,
 
 Be a Hero and give a copy out to everyone your class. Only imbeciles consider school as a place of competition.
 
-> **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term.
+> **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term. 
