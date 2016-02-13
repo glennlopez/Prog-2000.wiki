@@ -16,12 +16,12 @@ What is “main()” in a C program?
 
 Describe one difference between a “char” and an “int” variable?  
 
-> char and int both hold integers (non-floating point/whole numbers ie: not 1.0, 1.9, 2.etc..). The only difference between them is that char datatypes holds 0 to 255 values (2^8) and int contains 0 - 65,536 (2^16). Use char when describing human age, size of penis, or the letter of bra cup (A, B, C). Use int when describing how long these classroom lectures seem to take in relative time. 
+> char and int both hold integers (non-floating point/whole numbers ie: not 1.0, 1.9, 2.etc..). The only difference between them is that char datatypes holds 0 to 255 values (2^8) and int contains 0 - 65,536 (2^16). Use char when describing your age, size of your penis, or the letter of your bra cup (A, B, C). Use int when describing how long these classroom lectures seem to take in relative time. 
  
 
 What is the effect of this statement in your C program: #define PI 3.14159 ? 
 
-> This define statement will translate every occurrence of the Constant 'PI' in the program to the floating-point integer '3.14159'
+> This define statement will translate every occurrence of the Constant 'PI' in the program to the floating-point integer '3.14159'. Similarly #define PAOUT (*((volatile unsigned long *)0x40025010)) is used to translate every instance of PAOUT to a registry manipulation (found in your ez8.h file).
  
 For the following C statements, describe the actions that take place: int value; 
  value=0x1a; 
