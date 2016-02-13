@@ -1,3 +1,5 @@
+# A VARIATION OF BITWISE OPERATION WILL BE IN YOUR FINAL EXAM (know how to do this! or die trying)
+
 1) What value does num2 contain if the following statements are executed?
 <br />unsigned char num1, num2;
 <br />num1=0xA5;
