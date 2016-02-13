@@ -33,4 +33,4 @@ How does “value1” differ from “value2”: int value1;
 > value1 can contain negative integers where as value2 is unsigned so it will not be possible to store negative integers in this variable.
 
 How does a breakpoint affect the operation of your program and why would you use it?
-> Breakpoints don't get compiled so it does nothing. You can use it like a pro to disable an entire function when debugging/testing code (refer to my lab3_1.c and use deductive reasoning) //--see me if still unsure
+> Breakpoints don't get compiled so it does nothing. You can use it for debugging your code without having to delete it. ie: make use of //comment or /* comment */ to comment out code.
