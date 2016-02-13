@@ -16,7 +16,7 @@ folder) along with the rest of Lab 5. This will be part of your mark.
 > }`
 
 > **Do..While:**<br>
-> Code is executed at first then the condition is checked. So, the code are executed at least once in do...while loops.
+> Code is executed at first then the condition is checked. So, the code are executed at least once in do...while loops in the beginning EVEN IF the test condition is false (since it doesnt test the condition till after the code has executed).
 > `do {
 >    some code/s;
 > }
