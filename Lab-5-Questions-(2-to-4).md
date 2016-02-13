@@ -27,6 +27,8 @@ folder) along with the rest of Lab 5. This will be part of your mark.
 > `for(initialization statement; test expression; update statement) {
 >        code/s to be executed; 
 > }`
+>
+> Useful for iterating a loop when you have an idea for how long you need something to loop.
 
 The first program, 5.1 (lab5_1.c) is used to test your hardware and wiring.
 Study how it works and try it out. Troubleshoot any hardware connection errors. Next,
