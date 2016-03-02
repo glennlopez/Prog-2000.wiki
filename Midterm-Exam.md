@@ -2,7 +2,7 @@ I cannot post the actual Midterm on github (this website). I do not want a DMCA 
 
 I've decentralized the payment processor to bitcoin for downloading the midterm, which means you can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (other students may have a copy as well so be resourceful and ask around). 
 
-**Alternatively I've also posted the binary file on Usenet so if you're familiar with using ye-ol 70's tech, just look-up "m_midterm.zip" on oznzb.com or any of your fav nzb indexer.**
+**Alternatively, I've also posted the binary file on Usenet so if you're familiar with using ye-ol 70's tech, just look-up "m_midterm.zip" on oznzb.com or any of your fav nzb indexer.**
 
 Be a Hero and give a copy out to everyone your class. Only imbeciles consider school as a place of competition.
 
