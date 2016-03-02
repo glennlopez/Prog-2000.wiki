@@ -4,6 +4,6 @@ I've decentralized the payment processor to bitcoin for downloading the midterm,
 
 **Alternatively, I've also posted the binary file containing the midterm on Usenet so if you're familiar with using ye-ol 70's tech, just look-up "m_midterm.zip" on oznzb.com or any of your fav nzb indexer.**
 
-Be a Hero and give a copy out to everyone your class. Only imbeciles consider school as a place of competition.
+Last, but not least... Be a Hero. Give a copy out to everyone your class. Only imbeciles consider school as a place of competition. 
 
 > **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term. 
