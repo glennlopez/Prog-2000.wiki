@@ -2,9 +2,9 @@ I cannot post the actual Midterm on github (this website). I do not want a DMCA 
 
 I've decentralized the payment processor to bitcoin for downloading the midterm, which means you can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (other students may have a copy as well so be resourceful and ask around). 
 
-**Alternatively, I've posted the binary file containing the midterm on [Usenet](http://www.giganews.com/usenet-university/) so if you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under alt.binaries.e-book on any of your fav newsgroup/nzb indexer.**
+**Usenet: **I've posted the binary file containing the midterm on [Usenet](http://www.giganews.com/usenet-university/) so if you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer.
 
-**On that note, i've also made m_midterm.zip available on "alphabay" for 0.01 cents. If you have access to the deepweb, you can grab it there.**
+**Deepweb: **m_midterm.zip available on "alphabay" for 0.01 cents. If you have access to the deepweb, you can grab it there too.
 
 Last, but not least... Be a Hero. If you have managed to get a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make new friends.
 
