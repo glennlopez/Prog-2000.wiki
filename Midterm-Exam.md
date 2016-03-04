@@ -1,6 +1,6 @@
 I cannot post the actual Midterm on github (this website); I do not want a DMCA take-down notice. Lucky for you, several options exist for getting around this copy right issue. You can either email me so I can fwd you to an anonymous student who has the copy (5 hours - 3 weeks lead time) or...
 
-> **IMPORTANT:** Please do email me using a fake email (Mail2Tor or safe-mail.net). This way, if i'm ever forced to release any information about students that have emailed me, you will still remain forever anon. I have no control over what information I can with-hold as soon as the police get involved.
+> **IMPORTANT:** Please do email me using a fake email (Mail2Tor or safe-mail.net). This way, if i'm ever forced to release any information about students that have emailed me, you will still remain forever anon. I have no control over what information I can with-hold if the police ever gets involved (worse case scenario).
 
 Alternatively, an option exists for downloading the midterm using bitcoin  (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. If you are desperate the link above is for you. 
 
