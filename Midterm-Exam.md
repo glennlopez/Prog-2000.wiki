@@ -4,7 +4,7 @@ I've decentralized the payment processor to bitcoin for downloading the midterm,
 
 **Alternatively, I've posted the binary file containing the midterm on [Usenet](http://www.giganews.com/usenet-university/) so if you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under alt.binaries.e-book on any of your fav newsgroup/nzb indexer.**
 
-**"On that note, i've also made m_midterm.zip available on "alphabay" for 0.01 cents. If you have access to the deepweb, you can grab it there.**
+**On that note, i've also made m_midterm.zip available on "alphabay" for 0.01 cents. If you have access to the deepweb, you can grab it there.**
 
 Last, but not least... Be a Hero. If you have managed to get a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make new friends.
 
