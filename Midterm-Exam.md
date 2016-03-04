@@ -1,6 +1,6 @@
 I cannot post the actual Midterm on github (this website). I do not want a DMCA take-down notice. You can email me and ask for the midterm exam copy. I will provide you with a link and you can give it to whom ever you like as soon as I get around to your email.
 
-I've decentralized the payment processor to bitcoin for downloading the midterm, which means you can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (other students may have a copy as well so be resourceful and ask around). 
+I've decentralized the payment processor to bitcoin for downloading the midterm, which means you can also "buy" the midterm (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (students in your class may already have a copy so be resourceful and ask around). 
 
 > **Usenet:** I've posted the binary file containing the midterm on Usenet so if you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer.
 
