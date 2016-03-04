@@ -1,4 +1,4 @@
-I cannot post the actual Midterm on github (this website). I do not want a DMCA take-down notice. You can email me and ask for the midterm exam copy. I will provide you with a link and you can give it to whom ever you like as soon as I get around to your email.
+I cannot post the actual Midterm on github (this website); I do not want a DMCA take-down notice. 3 Options exist, all require effort. You can either email me and ask for the midterm exam copy (2days - 3weeks lead time) or...
 
 Alternatively, I've decentralized an option for downloading the midterm using bitcoin  (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP. **I do provide it for free** but may take me a while to respond to emails. If you are desperate the link above is for you (students in your class may already have a copy so be resourceful and ask around). 
 
