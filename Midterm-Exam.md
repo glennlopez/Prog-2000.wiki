@@ -6,6 +6,8 @@ I cannot post the actual Midterm on github (this website); I do not want a DMCA 
 
 Last, but not least... Be a Hero. If you have managed to get a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends :trollface:.
 
+On that note, you are free to publish and share m_midterm.zip to where ever you want in anyway or form. Facebook group, Dropshare, Dropbox, Torrent, Megashare, USB drive, in a binder etc.. 
+
 > **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term. I couldn't even tell you what to expect for finals because it could misguide you to study something else (something id rather not do). 
 
 > **My advice:** seek a tutor specializing in micro one term ahead of you and offer him 5 hours of your tutor hours in exchange for final exam information. I know, its exploiting a loophole but hey, engineering isn't just about math and science... sometimes you need to be resourceful and creative to solve problems.
