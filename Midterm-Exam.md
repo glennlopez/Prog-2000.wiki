@@ -2,7 +2,7 @@ I cannot post the actual Midterm on github (this website); I do not want a DMCA 
 
 Assuming you use bitcoin, you may download the midterm using Satoshibox (http://satoshibox.com/564bbeef12fb6dc3658b458b) if you need it ASAP.
 
-> **IMPORTANT:** Please do email me using a fake email (Mail2Tor or safe-mail.net). This way, if i'm ever forced to release any information about students that have emailed me, you will still remain forever anon. I have no control over what information I can with-hold if the police ever gets involved (worse case scenario).
+> **IMPORTANT:** Should you decide to email me, make sure you use a fake email (Mail2Tor or safe-mail.net). This way, if i'm ever forced to release any information about students that have emailed me, you will still remain forever anon.
 
 :exclamation: **Usenet:** If you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer or via [binsearch.info](http://www.binsearch.info/).
 
