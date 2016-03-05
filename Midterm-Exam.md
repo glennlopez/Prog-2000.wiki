@@ -2,7 +2,7 @@ I cannot post the actual Midterm on github (this website); I do not want a DMCA 
 
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer or by creating an NZB file via [binsearch.info](http://www.binsearch.info/). **Protip:** If you use GigaNews.com as your usenet provider, m_midterm.zip will remain visible to you till 2021.
 
-:bangbang: **Deepweb:** m_midterm.zip has deepweb presence on "HANSA" and "alphabay" and can be downloaded for 0.01 cents. If you have access to the TOR + bitcoin I recommend this route. Alternatively (if both market place goes down) m_midterm.zip is also available on Satoshibox.com (standard browser) or azsdjxck6kqdm7oz.onion (TOR browser) **/564bbeef12fb6dc3658b458b**
+:bangbang: **Deepweb:** m_midterm.zip has deepweb presence on "HANSA" and "alphabay" and can be downloaded for 0.01 cents. If you have access to TOR + bitcoin I recommend this route. Alternatively (if both market place goes down) m_midterm.zip is also available on Satoshibox.com (standard browser) or azsdjxck6kqdm7oz.onion (TOR browser) **/564bbeef12fb6dc3658b458b**
 
 Last, but not least... Be a Hero. If you have managed to get a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends :trollface:.
 
