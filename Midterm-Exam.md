@@ -1,6 +1,6 @@
 I cannot post the actual Midterm on github (this website); I do not want a DMCA take-down notice. Lucky for you, several options exist for getting around this copyright issue. You can either email me so I can fwd you to an anonymous student who has the copy or...
 
-:exclamation: **Usenet:** If you have access to ye-ol 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer or by creating an NZB via [binsearch.info](http://www.binsearch.info/).
+:exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb indexer or by creating an NZB file via [binsearch.info](http://www.binsearch.info/).
 
 :bangbang: **Deepweb:** m_midterm.zip also available on "HANSA" and "alphabay" for 0.01 cents. If you have access to the deepweb + bitcoin. Alternatively available on Satoshibox.com (standard browser) or azsdjxck6kqdm7oz.onion (TOR browser) **/564bbeef12fb6dc3658b458b**
 
