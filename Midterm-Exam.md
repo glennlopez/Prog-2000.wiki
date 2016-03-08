@@ -1,3 +1,6 @@
+>:paperclip: **Practice Exam:** https://mega.nz/#!IFtXjKSD
+
+>:key: **Decryption Key:** !uMh9ixazMsghU4Kv-uy94nbRW8tNrMbs570DIKkLa54
 
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb reader or search via [binsearch.info](http://www.binsearch.info/). Do a 1 month Platinum/Diamond trial with Giganews.com if you're desperate.
 
