@@ -1,6 +1,6 @@
 Download
 ---
->:paperclip: **Practice Exam:** https://mega.nz/#!IFtXjKSD
+>:paperclip: **Practice Midterm Exam:** https://mega.nz/#!IFtXjKSD
 
 >:key: **Decryption Key:** !uMh9ixazMsghU4Kv-uy94nbRW8tNrMbs570DIKkLa54
 
