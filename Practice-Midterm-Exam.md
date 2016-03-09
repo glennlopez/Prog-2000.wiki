@@ -1,5 +1,7 @@
 Download
 ---
+Be a Hero. If you have a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends :trollface:.
+
 >:paperclip: **Practice Midterm Exam:** https://mega.nz/#!IFtXjKSD
 
 >:key: **Decryption Key:** !uMh9ixazMsghU4Kv-uy94nbRW8tNrMbs570DIKkLa54
@@ -9,8 +11,6 @@ Mirrors
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb reader or search via [binsearch.info](http://www.binsearch.info/). Do a 1 month Platinum/Diamond trial with Giganews.com if you're desperate.
 
 :bangbang: **Deepweb:** m_midterm.zip has deepweb presence on "HANSA" and "alphabay" and can be downloaded for 0.01 cents. If you have access to TOR + bitcoin I recommend this route. Alternatively (if both market place goes down) m_midterm.zip is also available on Satoshibox.com (standard browser) or azsdjxck6kqdm7oz.onion (TOR browser) **/564bbeef12fb6dc3658b458b**
-
-Last, but not least... Be a Hero. If you have managed to get a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends :trollface:.
 
 > **FAQ#1:** I've been asked many times if I can also provide a final practice exam. **The answer is no**. Theres a reason for it, and its not because im an asshole. Truth is, multiple instructors teach first year courses and they all collaborate on a final exam (every student in 1st year will take exams with 4 other batches). This results in a differently generated exam every term. I couldn't even tell you what to expect for finals because it could misguide you to study something else (something id rather not do). 
 
