@@ -44,7 +44,7 @@
 > Watch Window lets you know what is going on step-by-step (rather, memory execution by memory execution) or line by line of what your code/firmware is doing. [Fact: Since your code is held in non-volatile memory devices such as ROM, EPROM, or flash memory it is officially called a FIRMWARE. Software is what you get when you have a Kernel to Hardware translation happening.]
 
 5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
-through the program and look at your count variable in the WATCH window, as it counts. There's a bad-ass way to do this if you want to impress your friends at (https://github.com/glennlopez/Cpp.Playground/blob/master/c%2B%2B%20tricks/whileLoop_decrementArgument.cpp)
+through the program and look at your count variable in the WATCH window, as it counts. <b>There's a bad-ass way to do this if you want to impress your friends at: </b> (https://github.com/glennlopez/Cpp.Playground/blob/master/c%2B%2B%20tricks/whileLoop_decrementArgument.cpp)
 <br />
 > unsigned char glenn = 0;<br /> 
 > while (glenn !=10) <br /> 
