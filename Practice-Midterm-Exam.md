@@ -1,6 +1,6 @@
 Download
 ---
-Be a Hero. If you have a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends :trollface:.
+Be a Hero. If you have a copy, then give it out to everyone your class. Only imbeciles consider school as a place of competition, and who knows... you may even make friends.
 
 >:paperclip: **Practice Midterm Exam:** https://mega.nz/#!IFtXjKSD
 
@@ -8,6 +8,8 @@ Be a Hero. If you have a copy, then give it out to everyone your class. Only imb
 
 Mirrors
 ---
+> To combat DMCA take downs, I've added some bad-ass mirrors below to prevent instructors from reporting "stolen" content being distributed on the net. So if you are reading this Dennis... have fun taking down usenet and the deepweb on your own. :trollface: 
+
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb reader or search via [binsearch.info](http://www.binsearch.info/). Do a 1 month Platinum/Diamond trial with Giganews.com if you're desperate.
 
 :bangbang: **Deepweb:** m_midterm.zip has deepweb presence on "HANSA" and "alphabay" and can be downloaded for 0.01 cents. If you have access to TOR + bitcoin I recommend this route. Alternatively (if both market place goes down) m_midterm.zip is also available on Satoshibox.com (standard browser) or azsdjxck6kqdm7oz.onion (TOR browser) **/564bbeef12fb6dc3658b458b**
