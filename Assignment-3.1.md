@@ -45,7 +45,7 @@
 
 5 and 6) Write a simple C program using a while loop that will count up from 0 to 10. Single step
 through the program and look at your count variable in the WATCH window, as it counts. <b>There's a bad-ass way to do this if you want to impress your friends at: </b> (https://github.com/glennlopez/Cpp.Playground/blob/master/c%2B%2B%20tricks/whileLoop_decrementArgument.cpp)
-<br />
+<br /> It should be noted that "!=" should NOT be used at every iteration loop scenario. Use your jugement. >= or <= are sometimes better.
 > unsigned char glenn = 0;<br /> 
 > while (glenn !=10) <br /> 
 > {<br /> 
