@@ -8,7 +8,7 @@ Be a Hero. If you have a copy, then give it out to everyone your class. Only imb
 
 Mirrors
 ---
-> To combat DMCA take downs, I've added some bad-ass mirrors below to prevent instructors from reporting "stolen" content being distributed on the net. So if you are reading this Dennis... have fun taking down usenet and the deepweb on your own. :trollface: 
+> To combat DMCA take downs, I've added some bad-ass mirrors below in the event some instructors report "stolen" content being distributed on my github repo. So if you are reading this Dennis... have fun taking down usenet and the deepweb on your own. :trollface: --bitch 
 
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb reader or search via [binsearch.info](http://www.binsearch.info/). Do a 1 month Platinum/Diamond trial with Giganews.com if you're desperate.
 
