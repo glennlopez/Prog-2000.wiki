@@ -23,7 +23,7 @@ behavior?
 > Bit masking (push_b=push_b&0x01) is used in this script to be able to use both buttons to control the same function.
 
 7. Does this program stop by itself? Why?
-> As long as the conditions for the loop is true then it will be stuck in this routine till the condition is false. For the program to stop by it self we need to have an else statement.
+> As long as the conditions for the loop is true then it will be stuck in this routine till the condition is false. For the program to stop by it self we need to have an else statement, or an "if(){" condition telling the loop to "break;" when the condition is reached.
 
 8. How does “=” differ from “==”?
 > "=" means "is" (aka: assigning operator) and "==" means "is equal to" (aka: conditional operator). Example: "push_button == 0x00" means push_button IS EQUAL TO to 0x00 while "push_button = PCIN" means push_button IS PCIN
