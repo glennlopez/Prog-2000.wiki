@@ -8,7 +8,7 @@ Be a Hero. If you have a copy, then give it out to everyone your class. Only imb
 
 Mirrors
 ---
-> To combat DMCA take downs, I've added some bad-ass mirrors below in the event some instructors report "stolen" content being distributed on my github repo :trollface: | If you want to stop cheating, then just make new exams. If you cannot find content to make new exams, update to a new uC... like say, using a modern uC (Arm Cortex), instead of something that no one in the industry uses *cough* Zilog *cough*
+> To combat DMCA take downs, I've added some bad-ass mirrors below in the event instructors report "stolen" content being distributed on my github repo :trollface: | If you want to stop cheating, then just make new exams (aka: doing your job). The necessity for making new exams every year should force you to keep adding new material to teach, which in turn forces you to seek newer uC as a platform to teach on.. which provides students who graduate with something useful to put on thier resume. Who would you rather hire, the guy that can program z80 or the other guy that can program Arm Cortex 64bit M4 uC? -- think about it
 
 :exclamation: **Usenet:** If you have access to ye-olde 70's decentralized tech, just look-up "m_midterm.zip" under (alt.binaries.e-book) using your fav newsgroup/nzb reader or search via [binsearch.info](http://www.binsearch.info/). Do a 1 month Platinum/Diamond trial with Giganews.com if you're desperate.
 
